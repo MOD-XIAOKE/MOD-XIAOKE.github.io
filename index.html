@@ -24,7 +24,7 @@
     -webkit-font-smoothing:antialiased;
   }
   ::selection{background:rgba(232,89,12,.16)}
-  .wrap{max-width:1000px; margin:0 auto; padding:0 20px}
+  .wrap{max-width:1240px; margin:0 auto; padding:0 20px}
   a{color:inherit; text-decoration:none}
 
   .topbar{
@@ -87,6 +87,7 @@
     padding:22px 20px;
     transition:background .18s ease;
   }
+  .mod-card[open] .mod-head{padding-bottom:12px}
   .mod-head::-webkit-details-marker{display:none}
   .mod-head:hover{background:#fafbfd}
   .mod-title{
@@ -98,10 +99,13 @@
     transition:transform .25s ease;
   }
   .mod-card[open] .chev{transform:rotate(180deg)}
-  .mod-body{padding:2px 18px 16px}
-  .mod-card[open] .mod-body{border-top:1px dashed var(--line2); padding-top:12px; margin-top:2px}
+  .mod-body{padding:0 18px 16px}
+  .mod-card[open] .mod-body{border-top:none; padding-top:0; margin-top:0}
 
-  .mod-desc{font-size:14px; color:var(--muted)}
+  .mod-desc{
+    font-size:14px; color:var(--muted);
+    padding-bottom:12px; border-bottom:1px solid var(--line);
+  }
 
   .files{margin-top:12px}
   .file-row{
@@ -133,11 +137,18 @@
   .lock-box{padding:12px 4px 6px; text-align:center}
   .lock-form{display:flex; gap:8px; justify-content:center}
   .lock-input{
-    width:200px; height:40px; padding:0 14px;
+    width:112px; height:38px; padding:0 10px;
     border:1px solid var(--line2); border-radius:999px;
-    font-size:16px; font-family:var(--sans); color:var(--txt); background:#fff; outline:none;
+    font-size:14.5px; font-family:var(--sans); color:var(--txt); background:#fff; outline:none;
+    text-align:center;
     transition:border-color .15s ease, box-shadow .15s ease;
+    -webkit-appearance:none; appearance:none;
   }
+  .lock-input::-ms-reveal,
+  .lock-input::-ms-clear{display:none; width:0; height:0}
+  .lock-input::-webkit-credentials-auto-fill-button,
+  .lock-input::-webkit-textfield-decoration-container,
+  .lock-input::-webkit-search-cancel-button{visibility:hidden; display:none !important; pointer-events:none; margin:0}
   .lock-input:focus{border-color:var(--sc, #e8590c); box-shadow:0 0 0 3px rgba(232,89,12,.1)}
   .lock-input.err{border-color:#d83a3a}
   .lock-btn{
@@ -189,12 +200,13 @@
     .brand-logo{width:30px; height:30px; border-radius:8px}
     .hero{padding:34px 0 22px}
     .mod-head{padding:18px 15px}
-    .mod-body{padding:2px 15px 14px}
+    .mod-card[open] .mod-head{padding-bottom:10px}
+    .mod-body{padding:0 15px 14px}
     .mod-title{font-size:16px}
     .file-row{gap:10px}
     .f-time{font-size:12px}
     .btn-dl{padding:4px 10px}
-    .lock-input{width:150px}
+    .lock-input{width:100px; font-size:13.5px; padding:0 8px}
     .kefu{width:46px; height:46px; right:16px; bottom:16px}
   }
   @media (prefers-reduced-motion: reduce){
