@@ -21,7 +21,7 @@ var SECTIONS = [
       { name: '挂机环境设置', url: 'https://1843345044.cdn.123clouddisk.com/1843345044/share/SIMP/%E8%AE%BE%E7%BD%AE%E6%8C%82%E6%9C%BA%E7%8E%AF%E5%A2%83.zip', desc: '第一次使用艺术机器人与游戏客户端更新后必须运行此程序', time: '2026-10-02' },
       { name: 'SIMP辅助工具', url: '', desc: '本店特供免费软件[上号软件]，挂机更轻松。', time: '2026-10-02' },
       { name: 'SIMP网络加速器', url: '', desc: '本店特供免费软件[SIMP网络加速器]，挂机更换稳定。', time: '2026-12-14' },
-      { name: 'SIMP盒子', url: '', desc: '本店特供免费软件[小可盒子]，挂机更方便。', time: '2026-12-10' },
+      { name: 'SIMP盒子', url: '', desc: '本店特供免费软件[小可盒子]，专用插件，安装更方便。', time: '2026-12-10' },
       { name: '艺术机器人使用说明', url: 'https://1843345044.cdn.123clouddisk.com/1843345044/share/SIMP/%E8%89%BA%E6%9C%AF%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.jpg', desc: '需要更多教程资料请添加客服QQ: 3637487607', time: '2026-10-02' },
     ]
   },
