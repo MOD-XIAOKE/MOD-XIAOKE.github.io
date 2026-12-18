@@ -53,6 +53,17 @@ var SECTIONS = [
     ]
   },
   {
+    id: 'noxmods',
+    title: 'NOXMods 插件',
+    color: '#b48322',
+    desc: '全服通用 支持360国服 亚服 欧服 美服 莱服 插件QQ群：823294873',
+    locked: true,
+    password: 'WHGJEJ',
+    files: [
+           { name: 'NOXMods安装器', url: 'https://noxmods.com/downloads/go?realm=EU', desc: '官方原版安装器。', time: '2026-12-15' },
+    ]
+  },
+  {
     id: 'others',
     title: '其它插件',
     color: '#8a94a3',
