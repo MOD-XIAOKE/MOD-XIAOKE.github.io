@@ -56,7 +56,7 @@ var SECTIONS = [
     id: 'noxmods',
     title: 'NOXMods 插件',
     color: '#b48322',
-    desc: '全服通用 支持360国服 亚服 欧服 美服 莱服 插件QQ群：823294873',
+    desc: '支持360国服  亚服  欧服  美服 四服，特别注意：不支持莱服也就是俄罗斯服。插件QQ群：823294873',
     locked: true,
     password: 'WHGJEJ',
     files: [
