@@ -33,6 +33,7 @@ var SECTIONS = [
     locked: true,
     password: 'NYSBYH',
     files: [
+      { name: '坦克世界路径扫描器', url: 'https://1843345044.cdn.123clouddisk.com/1843345044/%E8%87%AA%E7%94%A8%E7%A9%BA%E9%97%B4/share/%E8%B7%AF%E5%BE%84%E6%89%AB%E6%8F%8F.zip', desc: '在网吧，安装插件不知道路径，就用路径扫描器，一键扫描与一键启动游戏，[小可]特别制作版。', time: '2026-12-23' },
       { name: 'B4IT安装器中文版', url: 'https://1843345044.cdn.123clouddisk.com/1843345044/share/B4IT/B4IT%E5%AE%89%E8%A3%85%E5%99%A8%E4%B8%AD%E6%96%87%E7%89%88v3.7.zip', desc: '3.7中文版功能说明：游戏启动插件自动更新、不用频繁手动操作、一键安装与卸载(无残留)、界面简单清晰，[小可]特别制作版。', time: '2026-12-03' },
       { name: 'B4IT安装器英文版', url: 'https://b4it-release.oss-cn-beijing.aliyuncs.com/release/download/setup.exe.zip', desc: '官方原版安装器', time: '2026-10-14' },
       { name: 'B4IT安装器操作说明', url: 'https://1843345044.cdn.123clouddisk.com/1843345044/share/B4IT/B4IT%E5%AE%89%E8%A3%85%E5%99%A8%E6%93%8D%E4%BD%9C%E8%AF%B4%E6%98%8E.zip', desc: '英文版安装器操作说明', time: '2026-10-02' },
@@ -47,6 +48,7 @@ var SECTIONS = [
     locked: true,
     password: 'RYKJSD',
     files: [
+      { name: '坦克世界路径扫描器', url: 'https://1843345044.cdn.123clouddisk.com/1843345044/%E8%87%AA%E7%94%A8%E7%A9%BA%E9%97%B4/share/%E8%B7%AF%E5%BE%84%E6%89%AB%E6%8F%8F.zip', desc: '在网吧，安装插件不知道路径，就用路径扫描器，一键扫描与一键启动游戏，[小可]特别制作版。', time: '2026-12-23' },
       { name: 'PFMods-WG安装器中文版', url: 'https://1843345044.cdn.123clouddisk.com/1843345044/share/PF/PFMods-WG%E5%AE%89%E8%A3%85%E5%99%A8%E4%B8%AD%E6%96%87%E7%89%88v1.4.zip', desc: '1.4中文版功能说明：一键安装与卸载(无残留)、一键汉化、适配网吧环境、不卡游戏加载界面、界面简单清晰，[小可]特别制作版。', time: '2026-11-11' },
       { name: 'PFMods-WG安装器英文版', url: 'https://1843345044.cdn.123clouddisk.com/1843345044/share/PF/PFMods-WG%E5%AE%89%E8%A3%85%E5%99%A8%E8%8B%B1%E6%96%87%E7%89%88.zip', desc: '官方原版安装器。', time: '2026-10-14' },
       { name: 'PFMods-RU安装器', url: 'https://1843345044.cdn.123clouddisk.com/1843345044/share/PF/PFMods-RU%E5%AE%89%E8%A3%85%E5%99%A8.zip', desc: '俄罗斯服专用安装器', time: '2026-10-02' },
@@ -60,6 +62,7 @@ var SECTIONS = [
     locked: true,
     password: 'WHGJEJ',
     files: [
+           { name: '坦克世界路径扫描器', url: 'https://1843345044.cdn.123clouddisk.com/1843345044/%E8%87%AA%E7%94%A8%E7%A9%BA%E9%97%B4/share/%E8%B7%AF%E5%BE%84%E6%89%AB%E6%8F%8F.zip', desc: '在网吧，安装插件不知道路径，就用路径扫描器，一键扫描与一键启动游戏，[小可]特别制作版。', time: '2026-12-23' },
            { name: 'NOXMods安装器', url: 'https://noxmods.com/downloads/go?realm=EU', desc: '官方原版安装器。', time: '2026-12-15' },
     ]
   },
