@@ -70,11 +70,11 @@ var SECTIONS = [
     id: 'others',
     title: '其它插件',
     color: '#8a94a3',
-    desc: '更多插件与辅助工具文件',
+    desc: '支持360国服  亚服  欧服  美服。插件QQ群：823294873',
     locked: true,
     password: 'IAGATG',
     files: [
-      { name: '小可盒子', url: 'https://1843345044.cdn.123clouddisk.com/1843345044/share/SIMP/SIMP%E8%BE%85%E5%8A%A9%E5%B7%A5%E5%85%B7.zip', desc: '本软件提供插件的一键安装、更新与卸载管理服务、操作简单，完全免费使用，不收取任何费用。', time: '2026-10-21' },
+      { name: '去草', url: 'https://1843345044.cdn.123clouddisk.com/1843345044/%E8%87%AA%E7%94%A8%E7%A9%BA%E9%97%B4/share/%E5%8E%BB%E8%8D%89-%E5%B0%8F%E5%8F%AF%E7%89%88v1.7.zip', desc: '一键去草插件', time: '2026-12-25' },
     ]
   }
 ];
